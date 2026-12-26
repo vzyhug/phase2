@@ -1,0 +1,35 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+
+# Heavy or re-downloadable data (QTDB and NSTDB come from PhysioNet)
+data/raw/
+data/nstdb/
+data/v2_trial/
+*.npz
+!data/manifests/source_split_indices.npz
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+
+# Secrets
+.env
+.env.*
+kaggle.json
+
+# LaTeX build files
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc

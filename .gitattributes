@@ -1,0 +1,3 @@
+# Keep exact bytes: data/v2/build_info.json records SHA-256 hashes
+data/** -text
+scripts/build_qtdb_patient_split_3600_v2.py -text
